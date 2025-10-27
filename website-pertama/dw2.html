@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengenalan CSS</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- CSS & Favicon -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logoh-removebg-preview.png" type="image/png">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="navbar-logo">My<span>Courses</span>.</a>
+        <div class="navbar-nav">
+            <a href="home.html">Home</a>
+            <a href="materi.html">Materi</a>
+            <a href="dasarweb.html">Dasar Web</a>
+        </div>
+        <div class="ext-navbar">
+            <a href="#" id="menu"><i data-feather="menu"></i></a>
+        </div>
+    </nav>
+
+    <!-- Judul Halaman -->
+    <header class="judul-materi">
+        <h1>🎨 Dasar CSS</h1>
+        <p>Apa itu CSS?</p>
+    </header>
+
+    <!-- Konten -->
+    <main class="materi-detail">
+        <article>
+            <h2>Pengertian</h2>
+            <p>CSS (Cascading Style Sheets) adalah bahasa yang digunakan untuk mengatur tampilan dan layout halaman web.</p>
+
+            <h2>Contoh Penggunaan CSS</h2>
+<pre><code>h1 {
+  color: blue;
+  font-size: 24px;
+}
+</code></pre>
+
+            <h2>Cara Menyisipkan CSS</h2>
+            <ul>
+                <li><strong>Inline:</strong> langsung di dalam tag HTML, misalnya: <code>&lt;h1 style="color: red;"&gt;Judul&lt;/h1&gt;</code></li>
+                <li><strong>Internal:</strong> di dalam tag <code>&lt;style&gt;</code> di <code>&lt;head&gt;</code></li>
+                <li><strong>Eksternal:</strong> file `.css` terpisah dan dihubungkan dengan <code>&lt;link rel="stylesheet"&gt;</code></li>
+            </ul>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 MyCourses. All rights reserved.</p>
+    </footer>
+
+    <!-- Script -->
+    <script>
+        feather.replace();
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

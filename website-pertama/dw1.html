@@ -1,0 +1,80 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengenalan HTML</title>
+
+    <!-- Font & Icon -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- CSS & Favicon -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logoh-removebg-preview.png" type="image/png">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="#" class="navbar-logo">My<span>Courses</span>.</a>
+        <div class="navbar-nav">
+            <a href="home.html">Home</a>
+            <a href="materi.html">Materi</a>
+            <a href="dasarweb.html">Dasar Web</a>
+        </div>
+        <div class="ext-navbar">
+            <a href="#" id="menu"><i data-feather="menu"></i></a>
+        </div>
+    </nav>
+
+    <!-- Judul Materi -->
+    <header class="judul-materi">
+        <h1>💻 Dasar HTML</h1>
+        <p>Apa itu HTML?</p>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="materi-detail">
+        <article>
+            <h2>Pengertian</h2>
+            <p>HTML (HyperText Markup Language) adalah bahasa dasar untuk membuat struktur halaman web.</p>
+
+            <h2>Contoh Struktur HTML</h2>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Judul Halaman&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Selamat Datang&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+            <h2>Fungsi Tag Penting</h2>
+            <ul>
+                <li><code>&lt;h1&gt; - &lt;h6&gt;</code>: Judul</li>
+                <li><code>&lt;p&gt;</code>: Paragraf</li>
+                <li><code>&lt;a&gt;</code>: Tautan</li>
+                <li><code>&lt;img&gt;</code>: Gambar</li>
+            </ul>
+
+            <h2>Contoh Kasus</h2>
+            <p>Misalnya: Membuat halaman profil menggunakan tag HTML dasar seperti heading, paragraf, dan gambar.</p>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 MyCourses. All rights reserved.</p>
+    </footer>
+
+    <!-- Script -->
+    <script>
+        feather.replace();
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
